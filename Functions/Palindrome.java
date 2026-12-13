@@ -2,17 +2,17 @@ package Functions;
 import java.util.*;
 public class Palindrome {
 
-    public static boolean isPalindrome(int number) {
-        if (number < 0) {
+    public static boolean isPalindrome(int num) {
+        if (num < 0) {
             return false;
         }
 
-        int originalNumber = number;
+        int originalNumber = num;
         int reverse = 0;
-        while (number > 0) {
-            int digit = number % 10;
+        while (num > 0) {
+            int digit = num % 10;
             reverse = reverse * 10 + digit;
-            number = number / 10;
+            num = num / 10;
         }
         return originalNumber == reverse;
     }
