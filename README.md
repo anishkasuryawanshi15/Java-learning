@@ -11,43 +11,6 @@ This repository documents my progress from Java fundamentals to more advanced pr
 - **Version Control:** Git
 - **Repository Hosting:** GitHub
 
-## 📚 Topics Covered
-
-### 01. Java Fundamentals
-- Variables and Data Types
-- User Input and Output
-- Type Casting
-- Basic Arithmetic Programs
-
-### 02. Operators
-- Arithmetic Operators
-- Relational Operators
-- Logical Operators
-- Assignment Operators
-- Ternary Operator
-
-### 03. Conditional Statements
-- `if`, `if-else`, and `else-if`
-- `switch-case`
-- Voting Eligibility Checker
-- Profit and Loss Calculator
-- Largest of Three Numbers
-- Basic Calculator
-- Electricity Bill Calculator
-
-### 04. Loops
-- `for` and `while` Loops
-- Multiplication Table
-- Factorial Calculation
-- Sum of Even and Odd Numbers
-- Number Reversal
-
-### 05. Functions / Methods
-- Method Declaration and Calling
-- Methods with Parameters
-- Methods with Return Values
-- Factorial Using Methods
-- Prime Number Checking Using Methods
 
 ## 📂 Repository Structure
 
