@@ -1,4 +1,4 @@
-
+package Functions;
 import java.util.*;
 public class PerfectNumber {
     public static boolean checkPerfect(int num) {
